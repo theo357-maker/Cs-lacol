@@ -1,0 +1,118 @@
+{
+  "name": "CS la Colombe - Secrétariat",
+  "short_name": "Secrétariat",
+  "description": "Application de gestion administrative du Complexe Scolaire la Colombe",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#3498db",
+  "theme_color": "#3498db",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "fr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "dashboard.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tableau de bord de l'application"
+    },
+    {
+      "src": "screenshots/mobile-dashboard.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tableau de bord version mobile"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nouvel élève",
+      "short_name": "Élève",
+      "description": "Inscrire un nouvel élève",
+      "url": "/?action=new-student",
+      "icons": [
+        {
+          "src": "icons/student-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Valider paiement",
+      "short_name": "Paiement",
+      "description": "Valider un paiement",
+      "url": "/?action=validate-payment",
+      "icons": [
+        {
+          "src": "icons/payment-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Rapports",
+      "short_name": "Rapports",
+      "description": "Générer des rapports",
+      "url": "/?action=reports",
+      "icons": [
+        {
+          "src": "icons/report-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false
+}
